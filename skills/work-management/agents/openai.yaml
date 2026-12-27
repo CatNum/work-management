@@ -1,4 +1,4 @@
 interface:
   display_name: "个人工作管理 · 工作参谋"
-  short_description: "帮研发和技术协作人员澄清任务、安排优先级、沟通风险、推进验收与复盘"
-  default_prompt: "用 $work-management 帮我判断眼下最值得先做什么、找谁确认，以及怎么开口。"
+  short_description: "陪你梳理职场压力和责任边界，也帮你澄清需求、沟通协作、推进交付"
+  default_prompt: "用 $work-management 听我说说最近工作中遇到的事，陪我一起理一理。"

@@ -2,6 +2,8 @@
 
 给第一次独立负责项目的研发、实施和解决方案同学。遇到模糊任务、跨团队依赖或交付冲突时，可以直接讲眼前的困难，无需先整理成项目文档。
 
+也可以只来聊聊。遇到没人带、被排挤、工作中犯错后受到羞辱，或总觉得自己做得不够好时，可以说“我现在只想找人听我说说”。想要建议时，再一起分清自己能做什么、哪些支持需要团队提供。无需先判断经历是否构成霸凌。
+
 ## 从一句话开始
 
 > $work-management 下午只有一次联调机会，业务又临时要一份报表。我该怎么安排，怎么回复？
@@ -10,6 +12,7 @@
 
 | 想解决的问题 | 可以这样问 |
 |---|---|
+| [职场压力与支持](skills/work-management/references/support.md) | 我已经问了好几次，还是拿不到权限。进度慢真的都是我的错吗？ |
 | [任务与计划](skills/work-management/references/tasks.md) | 领导只给了一个方向，今天做到什么程度合适？ |
 | [需求与方案](skills/work-management/references/discovery.md) | 其他组说已有功能可以复用，我需要先核实什么？ |
 | [协作与汇报](skills/work-management/references/communication.md) | 把这些口述整理成日报，只给我能发的版本。 |
@@ -20,7 +23,7 @@
 
 用有仓库读取权限的账号，在 Skills Manager 中安装 [work-management](https://github.com/CatNum/work-management/tree/main/skills/work-management)，再部署到 Codex。输入 `$work-management` 并附上工作记录即可。更新时沿用同一来源。
 
-一个入口按需读取五个模块。默认给建议或草稿，不会自动发消息、改排期或后台跟踪。跨会话继续时，可先让它整理交接摘要，下一次把摘要带上。
+一个入口按需读取六个模块。可以倾听、给建议或写草稿，不会自动发消息、改排期或后台跟踪。跨会话继续时，可先让它整理交接摘要，下一次把摘要带上。
 
 ## 维护
 
